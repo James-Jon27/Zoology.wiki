@@ -3,7 +3,7 @@
 ## [MVP-List](https://github.com/James-Jon27/Zoology/wiki/MVP-List)
 List of features needed for the minimum viable product, MVP
 
-## [User Stories](https://github.com/James-Jon27)
+## [User Stories](https://github.com/James-Jon27/Zoology/wiki/User-Stories)
 List of user stories for each feature and their respective acceptance criteria
 
 ## [Database Schema](https://github.com/James-Jon27)
