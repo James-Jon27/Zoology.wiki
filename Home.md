@@ -1,0 +1,13 @@
+# Welcome to the Zoology wiki!
+
+## [MVP-List](https://github.com/James-Jon27)
+List of features needed for the minimum viable product, MVP
+
+## [User Stories](https://github.com/James-Jon27)
+List of user stories for each feature and their respective acceptance criteria
+
+## [Database Schema](https://github.com/James-Jon27)
+Shema of SQL database
+
+## [Wireframes](https://github.com/James-Jon27)
+Wireframes used to create a mock vision of what the site would look like
