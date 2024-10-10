@@ -1,6 +1,6 @@
 # Welcome to the Zoology wiki!
 
-## [MVP-List](https://github.com/James-Jon27)
+## [MVP-List](https://github.com/James-Jon27/Zoology/wiki/MVP-List)
 List of features needed for the minimum viable product, MVP
 
 ## [User Stories](https://github.com/James-Jon27)
